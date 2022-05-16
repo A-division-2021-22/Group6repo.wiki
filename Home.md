@@ -1,4 +1,4 @@
-# Welcome to the Group6repo wiki!
+# WELCOME TO TEAM GROUP6
 # MENTOR:Krishna Pai
 |S .No |Roll No |Names |Image |Branch |Hobbies |Address|
 |------|------|--------|------|-------|--------|-------|
