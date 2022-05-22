@@ -1,0 +1,23 @@
+# 1.Problem Definition
+## Need Statement
+#### Animal and bird welfare NGOs approached our students to design and develop an automated food and water feeder. This feeder can be placed indoors or outdoors for a prompt supply of food and water to stray animals and birds.
+### 1.1 Question and answer
+|SI.NO|Questions|Answer|objective/function/constraints|
+|-----|---------|------|------------------------------|
+|1.|what kind of machine do you want?|an automatic animal feeder|function|
+|2.|what kind of shape you prefer?|cylinder|objective|
+|3.|what should be the size?|height=35cm, base diameter=50cm|constraint|
+|4.|should the design be for all animals or specific to one?|only for birds|objective|
+|5.|how many compartments do you want?|it should be for water and solid foods|function|
+|6.|what should be the capacity of the compartments?|around 300gm|constraint|
+|7.|it should be portable or fixed one?|it should be portable|objective|
+|8.|what material do you want for the product|it's better to use fibre material to product|objective|
+|9.|do you want it to be hanging or to be placed on some surface?|we want it should be hanging|function|
+|10.|what should be the weight of the machine|it's better to product should light in weight|constraint|
+|11.|do you want to customise the design colour of the machine?|no, you make any design and colour it's ok|objective|
+|12.|what should be the budget of the machine?|with in 3000|constraint|
+|13.|do you want it to be fully automatic or semi-automatic?|we want fully automatic product|objective|
+|14.|what will be it's impact on the living of the birds?|feeding become easier and increase in survival rate|function|
+|15.|what about the rainy season, it should have a top roof or not?|off course it should have a top roof|objective|
+|16.|how many feeder machine you want?|we want 5 feeder machine|constraint|
+|17.|you want any sensor in this machine?|yes, we want a sensor to sense a birds presence|function|
