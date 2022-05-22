@@ -21,3 +21,7 @@
 |15.|what about the rainy season, it should have a top roof or not?|off course it should have a top roof|objective|
 |16.|how many feeder machine you want?|we want 5 feeder machine|constraint|
 |17.|you want any sensor in this machine?|yes, we want a sensor to sense a birds presence|function|
+
+### 1.2 Basic Survey and requirement
+|SI.NO|Observation from Surveys |Requirements|
+|-----|-------------------------|------------|
