@@ -41,6 +41,16 @@
 |05.|Machine should have two compartments|
 
 ### Problem Definition Version 1.1:-
-Design a automatic bird feeder machine,which should be user friendly,small in size and have two compartments.
+Design a automatic bird feeder machine,which should be user friendly,small in size and have two compartments
 
-### 1.4 Identify Constraints  
+### 1.4 IDENTIFY CONSTRAINTS 
+|SL.NO|CONSTRAINTS|
+|-----|-----------|
+|01|HEIGHT=35CM,BASE DIAMETER=50|
+|02|CAPACITY OF COMPARTMENTS AROUND 300g|
+|03|it should be light weight|
+|04|budget should be around 3000|
+|05|we want 5 feeder machine|
+
+### PR0BLEM DEFINITION version 1.2
+Design a automatic bird feeder machine,which should be user friendly,small in size and have two compartments.design should be of height=35cm and base diameter=50cm.it should have 2 compartments one for solid food and another for liquid with 300grams capacitY.The design should be light weight for easy handling.The total budget of the product should be 3000.we want 5 of them
