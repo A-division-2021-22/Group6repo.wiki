@@ -7,3 +7,6 @@
 |3|Open the chamber|
 |4|Transfer certain amount of food and water to bowl|
 |5|After the food and water supplied closes the chamber|
+### 2.2 Function Tree
+                             
+                             
