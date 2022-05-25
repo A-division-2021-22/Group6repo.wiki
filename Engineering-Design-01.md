@@ -41,7 +41,7 @@
 |05.|Machine should have two compartments|
 
 ### Problem Definition Version 1.1:-
-Design a automatic bird feeder machine,which should be user friendly,small in size and have two compartments
+Design a automatic bird feeder machine,which should be user friendly,small in size and have two compartments.
 
 ### 1.4 IDENTIFY CONSTRAINTS 
 |SL.NO|CONSTRAINTS|
