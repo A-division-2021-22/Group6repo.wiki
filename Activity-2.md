@@ -25,8 +25,22 @@
 ### 1.2 Basic Survey and requirement
 |SI.NO|Observation from Surveys |Requirements|
 |-----|-------------------------|------------|
-|1.|
-|2.|
-|3.|
-|4.|
-|5.|
+|1.|Machine|It should be Automatic|
+|2.|Weight|It should light in Weight|
+|3.|Size|It should be compact and Portable|
+|4.|Design|It should be Attractive|
+|5.|Cost|It should be feasible|
+
+### 1.3 Identifying Client's Objectives
+|SI.NO|Objectives|
+|-----|----------| 
+|01.|Machine should be automatic|
+|02.|Machine should help feed birds|
+|03.|Machine should be User friendly|
+|04.|Machine should be small in size|
+|05.|Machine should have two compartments|
+
+### Problem Definition Version 1.1:-
+Design a automatic bird feeder machine,which should be user friendly,small in size and have two compartments.
+
+### 1.4 Identify Constraints  
