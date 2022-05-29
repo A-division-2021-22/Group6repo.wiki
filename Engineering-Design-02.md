@@ -1,5 +1,5 @@
 # 2.Conceptual Design and Product Architecture
-### 2.1 Establishing Functions
+##  2.1 Establishing Functions
 |SL.NO|Function|
 |-----|--------|
 |1|Store food and water in container|
@@ -10,7 +10,7 @@
 ### 2.2 Function Tree
 <img src="https://github.com/A-division-2021-22/Group6repo/blob/main/WhatsApp%20Image%202022-05-25%20at%204.43.26%20PM.jpeg?raw=true">
 
-### Morphological Chart
+##  Morphological Chart
 
 |Serial No.|Sub-functions|Means-1|Means-2|Means-3|Means-4|
 |----------|-------------|-------|-------|-------|-------|                            
