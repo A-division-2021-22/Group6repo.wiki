@@ -9,5 +9,11 @@
 |5|After the food and water supplied closes the chamber|
 ### 2.2 Function Tree
 <img src="https://github.com/A-division-2021-22/Group6repo/blob/main/WhatsApp%20Image%202022-05-25%20at%204.43.26%20PM.jpeg?raw=true">
-                             
-                             
+
+### Morphological Chart
+
+|Serial No.|Sub-functions|Means-1|Means-2|Means-3|Means-4|
+|----------|-------------|-------|-------|-------|-------|                            
+|01.|Hanging|Hook <img src="" width=100 height=90>|Rod <img src="" width=100 height=90>|spring <img src="" width=100 height=90>|String <img src="" width=100 height=90>|
+|02.|Food Storage(Container)|Plastic Container <img src="" width=100 height=90>|Glass Container <img src="" width=100 height=90>|Box <img src="" width=100 height=90>| |
+|03.|Material|Plywood <img src="" width=100 height=90>|Fiber <img src="" width=100 height-90>|Acrylic <img src="" width=100 height=90>|Plastic <img src="" width=100 height=90>|                            
