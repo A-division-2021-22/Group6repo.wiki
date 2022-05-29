@@ -16,4 +16,4 @@
 |----------|-------------|-------|-------|-------|-------|                            
 |01.|Hanging|Hook <img src="" width=100 height=90>|Rod <img src="" width=100 height=90>|spring <img src="" width=100 height=90>|String <img src="" width=100 height=90>|
 |02.|Food Storage(Container)|Plastic Container <img src="" width=100 height=90>|Glass Container <img src="" width=100 height=90>|Box <img src="" width=100 height=90>| |
-|03.|Material|Plywood <img src="" width=100 height=90>|Fiber <img src="" width=100 height-90>|Acrylic <img src="" width=100 height=90>|Plastic <img src="" width=100 height=90>|                            
+|03.|Material|Plywood <img src="" width=100 height=90>|Fiber <img src="" width=100 height90>|Acrylic <img src="" width=100 height=90>|Plastic <img src="" width=100 height=90>|                            
