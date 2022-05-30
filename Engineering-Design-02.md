@@ -28,4 +28,4 @@
 ### 2.4.3 Design Concept-03
 <img src="https://github.com/A-division-2021-22/Group6repo/blob/main/IMG-20220530-WA0005.jpg?raw=true" width=500 height=500>
 ### 2.4.4 Design Concept-04
-<img src="">
+<img src="https://github.com/A-division-2021-22/Group6repo/blob/main/IMG-20220530-WA0006.jpg?raw=true" width=500 height=500>
