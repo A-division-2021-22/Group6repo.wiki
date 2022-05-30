@@ -20,3 +20,12 @@
 |04.|Sensors|Sound Sensor <img src="https://github.com/A-division-2021-22/Group6repo/blob/main/Sound%20sensor.jpeg?raw=true" width=100 height=90>|Proximity Sensor <img src="https://github.com/A-division-2021-22/Group6repo/blob/main/proximity%20sensor.jpeg?raw=true" width=100 height=90>|Weight Sensor <img src="https://github.com/A-division-2021-22/Group6repo/blob/main/weight%20sensor.jpeg?raw=true" width=100 height=90>|Ultra Sonic Sensor <img src="https://github.com/A-division-2021-22/Group6repo/blob/main/ultra%20sonic%20sensor.jpeg?raw=true" width=100 height=90>|
 
 ## 2.4 Concept Generation
+
+### 2.4.1 Design Concept-01
+<img src="">
+### 2.4.2 Design Concept-02
+<img src="">
+### 2.4.3 Design Concept-03
+<img src="">
+### 2.4.4 Design Concept-04
+<img src="">
