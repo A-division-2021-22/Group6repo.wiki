@@ -24,7 +24,7 @@
 ### 2.4.1 Design Concept-01
 <img src="https://github.com/A-division-2021-22/Group6repo/blob/main/IMG-20220530-WA0003.jpg?raw=true" width=500 height=500>
 ### 2.4.2 Design Concept-02
-<img src="">
+<img src="https://github.com/A-division-2021-22/Group6repo/blob/main/IMG-20220530-WA0004.jpg?raw=true" width=500 height=500>
 ### 2.4.3 Design Concept-03
 <img src="">
 ### 2.4.4 Design Concept-04
