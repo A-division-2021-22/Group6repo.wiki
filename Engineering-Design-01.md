@@ -53,7 +53,7 @@ Design a automatic bird feeder machine,which should be user friendly,small in si
 |05|we want 5 feeder machine|
 
 ### PR0BLEM DEFINITION version 1.2
-Design a automatic bird feeder machine,which should be user friendly,small in size and have two compartments.design should be of height=35cm and base diameter=50cm.it should have 2 compartments one for solid food and another for liquid with 300grams capacity.The design should be light weight for easy handling. The total budget of the product should be 3000.We want 5 of them
+Design a automatic bird feeder machine,which should be user friendly,small in size and have two compartments.design should be of height of 35cm and base diameter of 50cm.it should have 2 compartments one for solid food and another for liquid with 300grams capacity.The design should be light weight for easy handling. The total budget of the product should be RS3000.We want 5 of them
 
 ### 1.5 Establish Functions
 |SL.NO|FUNTIONS|
@@ -64,4 +64,4 @@ Design a automatic bird feeder machine,which should be user friendly,small in si
 |0.4|Feeding become easier|
 |0.5|Sensor to check the arrival of the bird|
 ### Problem Definiton version 1.3
-Design a automatic bird feeder machine, which should be user friendly, small in size  and have two compartments. The desgin should be of the height=35cm and base diameter=50cm.It should also contain 2 compartments one for solid food and another for liquid with  300 grams capacity. The design should be light weight for and easy handling. The total budget pf the product should be 3000.We want 5 of them. The machine should be automatic ,easy to hang and sensor to check the arrival  of the bird.
+Design a automatic bird feeder machine, which should be user friendly, small in size  and have two compartments. The desgin should be of the height of 35cm and base diameter of 50cm.It should also contain 2 compartments one for solid food and another for liquid with  300 grams capacity. The design should be light weight for and easy handling. The total budget pf the product should be RS3000.We want 5 of them. The machine should be automatic ,easy to hang and sensor to check the arrival  of the bird.
