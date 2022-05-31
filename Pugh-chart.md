@@ -14,7 +14,7 @@ Ease to use =3
 Maintenance =3
 
 space =6
-|Design Objectives|weight|concept design-01|concept design-02|concept design-03|concept design-04|concept design-05|
+|Design Objectives|weight|design concept-01|design concept-02|design concept-03|design concept-04|design concept-05|
 |-----------------|------|-----------------|-----------------|-----------------|-----------------|-----------------| 
 |Aesthetics|6|     |      |      |      |datum|
 |Cost|7|    |    |     |     |datum|
