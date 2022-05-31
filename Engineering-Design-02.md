@@ -33,5 +33,5 @@
 ### 2.4.4 Design Concept-04
 <img src="https://raw.githubusercontent.com/A-division-2021-22/Group6repo/6ef0ba1820d05cdadc765c747cec4befd275bbfa/WhatsApp%20Image%202022-05-31%20at%207.30.35%20PM.jpeg" width=500 height=500>
 
-### 2.4.5 Reference Concept-05
+### 2.4.5 Design Concept-05
 <img src="https://raw.githubusercontent.com/A-division-2021-22/Group6repo/afa0ea1081ab6e9399f25ec850b7db2c8ae7a781/WhatsApp%20Image%202022-05-31%20at%2010.28.49%20PM.jpeg" width=500 height=500>
