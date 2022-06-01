@@ -49,4 +49,4 @@
 <img src="https://raw.githubusercontent.com/A-division-2021-22/Group6repo/6ef0ba1820d05cdadc765c747cec4befd275bbfa/WhatsApp%20Image%202022-05-31%20at%207.30.35%20PM.jpeg" width=500 height=500>
 
 ### 2.6.5 Design Concept-05
-<img src="https://raw.githubusercontent.com/A-division-2021-22/Group6repo/afa0ea1081ab6e9399f25ec850b7db2c8ae7a781/WhatsApp%20Image%202022-05-31%20at%2010.28.49%20PM.jpeg" width=500 height=500>
+<img src="https://raw.githubusercontent.com/A-division-2021-22/Group6repo/70f647f2f72d301996897fd34a9e371fb352b25e/WhatsApp%20Image%202022-06-01%20at%202.40.50%20PM.jpeg" width=500 height=500>
