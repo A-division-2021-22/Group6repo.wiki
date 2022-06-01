@@ -1,5 +1,5 @@
 
-##  2.1 Establishing Functions
+##  3.1 Establishing Functions
 |SL.NO|Function|
 |-----|--------|
 |1|Store food and water in container|
@@ -8,15 +8,15 @@
 |4|Transfer certain amount of food and water to bowl|
 |5|After the food and water supplied closes the chamber|
 
-##  2.2 Function Tree
+##  3.2 Function Tree
 <img src="https://github.com/A-division-2021-22/Group6repo/blob/main/WhatsApp%20Image%202022-05-25%20at%204.43.26%20PM.jpeg?raw=true">
 
-## 2.3 Functional Clustering
+## 3.3 Functional Clustering
 
 <img src="https://raw.githubusercontent.com/A-division-2021-22/Group6repo/519ac2dc4c684001bd6d0ce60ece662a46421522/WhatsApp%20Image%202022-06-01%20at%2012.52.50%20PM.jpeg">
 
 
-## 2.4 Sub Systems Identified
+## 3.4 Sub Systems Identified
 
 1.Food and water storing unit
 
@@ -25,7 +25,7 @@
 3.Food and water supplying unit
 
 
-##  2.5 Morphological Chart
+##  3.5 Morphological Chart
 
 |Serial No.|Sub-functions|Means-1|Means-2|Means-3|Means-4|
 |----------|-------------|-------|-------|-------|-------|                            
