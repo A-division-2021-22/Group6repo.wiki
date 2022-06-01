@@ -1,25 +1,20 @@
-# A-Pugh Chart
-## Problem: Now a days people feels difficult to feed their animals and birds.
-## Reference image
+
+## a.Reference image
 <img src="https://raw.githubusercontent.com/A-division-2021-22/Group6repo/70f647f2f72d301996897fd34a9e371fb352b25e/WhatsApp%20Image%202022-06-01%20at%202.40.50%20PM.jpeg" width=400 height=400>
 
  (https://images.app.goo.gl/stGyTSGRAxXcLYV78)
 
 ###  objectives with weightages are:
-
-Aesthetics =6
-
-Cost =7
-
-Installation =7
-
-Safety =4
-
-Ease to use =3
-
-Maintenance =3
-
-space =6
+|Objectives|Weights|
+|----------|-------|
+|Aesthetics|6|
+|Cost|7|
+|Installation|7|
+|Safety|4|
+|Ease to use|3|
+|Maintenance|3|
+|space|6|
+## b.Pugh Chart
 |Design Objectives|weight|design concept-01|design concept-02|design concept-03|design concept-04|design concept-05|
 |-----------------|------|-----------------|-----------------|-----------------|-----------------|-----------------| 
 |Aesthetics|6|  0   |  ++   |  ++  |    +  |datum|
@@ -32,7 +27,7 @@ space =6
 |- Score| | 10 | 3|4 | 10| 0| 
 |Total| | 1| 29| 14| 3| 0| 
 
-##  B-Image of selected concept design
+##  c.Image of selected concept design
 
 <img src="https://github.com/A-division-2021-22/Group6repo/blob/main/IMG-20220530-WA0004.jpg?raw=true" width=500 height=500>
 
