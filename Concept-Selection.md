@@ -22,12 +22,12 @@ Maintenance =3
 space =6
 |Design Objectives|weight|design concept-01|design concept-02|design concept-03|design concept-04|design concept-05|
 |-----------------|------|-----------------|-----------------|-----------------|-----------------|-----------------| 
-|Aesthetics|6|     |      |      |      |datum|
-|Cost|7|    |    |     |     |datum|
-|Installation|7|   |    |     |     |datum|
-|Safety|4| |    |     |     |datum|
-|Ease to use|3| |    |     |     |datum|
-|Maintenance|3| |    |     |     |datum|
+|Aesthetics|6|  0   |  ++   |  ++  |    +  |datum|
+|Cost|7|  -  | +   |  -|  -   |datum|
+|Installation|7|  + |  +  |  0 |  +   |datum|
+|Safety|4| +|  -  |  0 |  0 |datum|
+|Ease to use|3|+ |   ++ |   +  |   0 |datum|
+|Maintenance|3| -|  -|   0  |  -|datum|
 
 
 
