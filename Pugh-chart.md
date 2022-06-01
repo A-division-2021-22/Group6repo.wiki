@@ -1,6 +1,6 @@
 # Pugh Chart
 ## Problem:now a days people feels difficult to feed their animals and birds.
-## Design Concpet05- Taken from Google for reference 
+## Design Concpet05- Taken from Google for reference (https://images.app.goo.gl/stGyTSGRAxXcLYV78)
 ###  objectives with weightages are:
 Aesthetics =6
 
