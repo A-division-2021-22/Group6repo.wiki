@@ -28,6 +28,9 @@ space =6
 |Safety|4| +|  0|  0 |  0 |datum|
 |Ease to use|3|0 |   ++ |   +  |   0 |datum|
 |Maintenance|3| -|  -|  + |  -|datum|
+|+ Score|| | |. | | |
+|- Score| |  | | | | | 
+|Total|. | | | | | | 
 
 
 
