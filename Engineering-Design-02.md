@@ -7,8 +7,22 @@
 |3|Open the chamber|
 |4|Transfer certain amount of food and water to bowl|
 |5|After the food and water supplied closes the chamber|
+
 ##  2.2 Function Tree
 <img src="https://github.com/A-division-2021-22/Group6repo/blob/main/WhatsApp%20Image%202022-05-25%20at%204.43.26%20PM.jpeg?raw=true">
+
+## 2.3 Functional Clustering
+
+<img src="https://raw.githubusercontent.com/A-division-2021-22/Group6repo/e3afad6e00bace3626a646f17f0e13be5a64b947/WhatsApp%20Image%202022-06-01%20at%2011.59.51%20AM.jpeg">
+
+## Sub Systems Identified
+
+1.Food and water storing unit
+
+2.Sensor unit
+
+3.Food and water supplying unit
+
 
 ##  2.3 Morphological Chart
 
