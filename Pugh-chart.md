@@ -1,8 +1,12 @@
 # Pugh Chart
 ## Problem:now a days people feels difficult to feed their animals and birds.
 ## Design Concpet05- Taken from Google for reference
-<img src=" (https://images.app.goo.gl/stGyTSGRAxXcLYV78)
+<img src="https://raw.githubusercontent.com/A-division-2021-22/Group6repo/70f647f2f72d301996897fd34a9e371fb352b25e/WhatsApp%20Image%202022-06-01%20at%202.40.50%20PM.jpeg" width=400 height=400>
+
+ (https://images.app.goo.gl/stGyTSGRAxXcLYV78)
+
 ###  objectives with weightages are:
+
 Aesthetics =6
 
 Cost =7
