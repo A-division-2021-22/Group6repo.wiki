@@ -25,7 +25,7 @@ space =6
 |Aesthetics|6|  0   |  ++   |  ++  |    +  |datum|
 |Cost|7|  -  | +   |  0|  -   |datum|
 |Installation|7|  + |  +  |  0 |  +   |datum|
-|Safety|4| +|  0|  + |  0 |datum|
+|Safety|4| +|  0|  - |  0 |datum|
 |Ease to use|3|0 |   ++ |   +  |   0 |datum|
 |Maintenance|3| -|  -|  + |  -|datum|
 |+ Score|| 11|32 | 18| | |
