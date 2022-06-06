@@ -4,7 +4,7 @@
 
  (https://images.app.goo.gl/stGyTSGRAxXcLYV78)
 
-###  objectives with weightages are:
+###  Objectives with weightages are:
 |Objectives|Weightage|
 |----------|-------|
 |Aesthetics|6|
