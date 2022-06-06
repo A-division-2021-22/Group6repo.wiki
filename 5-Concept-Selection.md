@@ -5,7 +5,7 @@
  (https://images.app.goo.gl/stGyTSGRAxXcLYV78)
 
 ###  objectives with weightages are:
-|Objectives|Weights|
+|Objectives|Weightage|
 |----------|-------|
 |Aesthetics|6|
 |Cost|7|
@@ -15,14 +15,14 @@
 |Maintenance|3|
 |Space|6|
 ## b.Pugh Chart
-|Design Objectives|weight|design concept-01|design concept-02|design concept-03|design concept-04|design concept-05|
+|Design Objectives|Weightage|Design concept-01|Design concept-02|Design concept-03|Design concept-04|Design concept-05|
 |-----------------|------|-----------------|-----------------|-----------------|-----------------|-----------------| 
-|Aesthetics|6|  0   |  ++   |  ++  |    +  |datum|
-|Cost|7|  -  | +   |  0|  -   |datum|
-|Installation|7|  + |  +  |  0 |  +   |datum|
-|Safety|4| +|  0|  - |  0 |datum|
-|Ease to use|3|0 |   ++ |   +  |   0 |datum|
-|Maintenance|3| -|  -|  + |  -|datum|
+|Aesthetics|6|  0   |  ++   |  ++  |    +  |Datum|
+|Cost|7|  -  | +   |  0|  -   |Datum|
+|Installation|7|  + |  +  |  0 |  +   |Datum|
+|Safety|4| +|  0|  - |  0 |Datum|
+|Ease to use|3|0 |   ++ |   +  |   0 |Datum|
+|Maintenance|3| -|  -|  + |  -|Datum|
 |+ Score|| 11|32 | 18| 13| 0|
 |- Score| | 10 | 3|4 | 10| 0| 
 |Total| | 1| 29| 14| 3| 0| 
