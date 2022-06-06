@@ -13,7 +13,7 @@
 |Safety|4|
 |Ease to use|3|
 |Maintenance|3|
-|space|6|
+|Space|6|
 ## b.Pugh Chart
 |Design Objectives|weight|design concept-01|design concept-02|design concept-03|design concept-04|design concept-05|
 |-----------------|------|-----------------|-----------------|-----------------|-----------------|-----------------| 
