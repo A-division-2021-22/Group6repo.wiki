@@ -1,7 +1,7 @@
 # Calculation
  ### Material PVC 
 * density=1.38g/cm^3
-### plate
+### Plate
 * Volume=pi * r * r * h
 
         =pi * 10 * 10 * 35
