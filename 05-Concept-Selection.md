@@ -34,21 +34,21 @@
 ### Interaction Details
 |Sub-System 1| Sub-System 2| Sub-System 3|
 |------------|-------------|-------------|
-|Data Interaction|
-|Spatial Interaction|
-|Energy Interacton|
+|Data Interaction|No|No|
+|Spatial Interaction|Yes|Yes|
+|Energy Interacton|No|Yes|
 
 |Sub-System 2| Sub-System 1| Sub-System 3|
 |------------|-------------|-------------|
-|Data Interaction|
-|Spatial Interaction|
-|Energy Interacton|
+|Data Interaction|No|No|
+|Spatial Interaction|Yes|Yes|
+|Energy Interacton|No|No|
 
 |Sub-System 3| Sub-System 2| Sub-System 1|
 |------------|-------------|-------------|
-|Data Interaction|
-|Spatial Interaction|
-|Energy Interacton|
+|Data Interaction|No|No|
+|Spatial Interaction|Yes|Yes|
+|Energy Interacton|No|No|
 
 
 
