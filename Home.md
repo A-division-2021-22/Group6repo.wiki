@@ -1,1 +1,1 @@
-Welcome to the Group6repo wiki!
+Welcome to the Group6
